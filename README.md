@@ -10,6 +10,6 @@ I built a web panel and a terminal menu to manage Zapret on my Keenetic router. 
 
 ### ZapSub · *In development*
 
-When a game doesn’t have Turkish subtitles, ZapSub reads the dialogue on screen and shows a translation over the game. It runs on Windows and can translate offline with Ollama or Argos Translate.
+I’m building ZapSub for **offline game translation** on Windows. It reads dialogue on screen and shows Turkish subtitles as you play. Once you’ve set up a local model with Ollama or Argos Translate, the translation runs entirely on your PC without an internet connection.
 
 For games with supported language files, I can also edit translations, build a patch and restore the original files from a backup.
